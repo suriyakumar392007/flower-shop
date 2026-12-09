@@ -198,6 +198,20 @@ function Footer() {
   );
 }
 function ScrollToTop() {
+  const [isVisible, setIsVisible] = React.useState(false);
+
+  React.useEffect(() => {
+    function handleScroll() {
+      setIsVisible(window.scrollY > 300);
+    }
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   function handleScrollToTop() {
     window.scrollTo({
       top: 0,
@@ -206,18 +220,20 @@ function ScrollToTop() {
   }
 
   return (
-    <button
-      className="scroll-top"
-      onClick={handleScrollToTop}
-      aria-label="Scroll to top"
-      title="Back to top"
-    >
-      ↑
-    </button>
+    <>
+      {isVisible && (
+        <button
+          className="scroll-top"
+          onClick={handleScrollToTop}
+          aria-label="Scroll to top"
+          title="Back to top"
+        >
+          ↑
+        </button>
+      )}
+    </>
   );
 }
-
-
 function App() {
   return (
     <div className="app">
