@@ -255,6 +255,8 @@ function NotFound() {
 function App() {
   const [isLoading, setIsLoading] = React.useState(true);
 
+  const isHomePage = window.location.pathname === "/";
+
   React.useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
@@ -262,6 +264,10 @@ function App() {
 
     return () => clearTimeout(timer);
   }, []);
+
+  if (!isHomePage) {
+    return <NotFound />;
+  }
 
   if (isLoading) {
     return (
