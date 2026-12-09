@@ -197,6 +197,26 @@ function Footer() {
     </footer>
   );
 }
+function ScrollToTop() {
+  function handleScrollToTop() {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  }
+
+  return (
+    <button
+      className="scroll-top"
+      onClick={handleScrollToTop}
+      aria-label="Scroll to top"
+      title="Back to top"
+    >
+      ↑
+    </button>
+  );
+}
+
 
 function App() {
   return (
@@ -209,6 +229,7 @@ function App() {
       <Contact />
       <Newsletter />
       <Footer />
+       <ScrollToTop />
     </div>
   );
 }
