@@ -239,3 +239,100 @@ body {
   color: #dddddd;
   margin: 8px 0;
 }
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 60px 5%;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+
+  .features {
+    gap: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-content p:not(.tagline) {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image img {
+    height: 320px;
+    max-width: 400px;
+  }
+
+  .flowers h2,
+  .about h2,
+  .why-us h2 {
+    font-size: 29px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .contact h2 {
+    font-size: 27px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-image img {
+    height: 260px;
+  }
+
+  .flowers,
+  .about,
+  .why-us {
+    padding: 60px 6%;
+  }
+}
