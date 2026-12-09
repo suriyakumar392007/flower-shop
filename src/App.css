@@ -628,3 +628,35 @@ button,
     width: 100%;
   }
 }
+/* Scroll To Top Button */
+.scroll-top {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #e66b91;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(230, 107, 145, 0.3);
+  z-index: 999;
+  transition: all 0.3s ease;
+}
+
+.scroll-top:hover {
+  background: #315c42;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 480px) {
+  .scroll-top {
+    width: 42px;
+    height: 42px;
+    right: 15px;
+    bottom: 15px;
+  }
+}
