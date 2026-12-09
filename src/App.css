@@ -336,3 +336,74 @@ body {
     padding: 60px 6%;
   }
 }
+/* Flower Product Grid */
+.flower-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.flower-card {
+  background: #fff7f8;
+  padding: 18px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.flower-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(230, 107, 145, 0.15);
+}
+
+.flower-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.flower-card h3 {
+  color: #315c42;
+  font-size: 21px;
+  margin: 18px 0 8px;
+}
+
+.flower-card p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.flower-card h4 {
+  color: #e66b91;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.flower-card button {
+  background: #315c42;
+  color: white;
+  border: none;
+  padding: 11px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.flower-card button:hover {
+  background: #e66b91;
+}
+
+/* Responsive Product Grid */
+@media (max-width: 768px) {
+  .flower-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flower-card img {
+    height: 280px;
+  }
+}
