@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import "./App.css";
 
 function Navbar() {
@@ -78,8 +78,8 @@ function Flowers() {
       <p>Find the perfect flowers for every special occasion.</p>
 
       <div className="flower-grid">
-        {products.map((flower, index) => (
-          <div className="flower-card" key={index}>
+        {products.map((flower) => (
+          <div className="flower-card" key={flower.name}>
             <img src={flower.image} alt={flower.name} />
             <h3>{flower.name}</h3>
             <p>{flower.description}</p>
@@ -140,12 +140,50 @@ function Contact() {
       <h2>Let's Make Someone Smile!</h2>
       <p>Have a question? We'd love to hear from you.</p>
 
-      <a
-        href="mailto:hello@bloomify.com"
-        className="primary-btn"
-      >
+      <a href="mailto:hello@bloomify.com" className="primary-btn">
         Contact Us
       </a>
+    </section>
+  );
+}
+
+function Newsletter() {
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  function handleSubscribe(event) {
+    event.preventDefault();
+
+    if (!email.trim()) {
+      setMessage("Please enter your email address.");
+      return;
+    }
+
+    setMessage("Thank you for subscribing! 🌸");
+    setEmail("");
+  }
+
+  return (
+    <section className="newsletter">
+      <h2>Stay In Bloom!</h2>
+
+      <p>
+        Subscribe to receive flower updates and special offers.
+      </p>
+
+      <form onSubmit={handleSubscribe}>
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          value={email}
+          onChange={(event) => setEmail(event.target.value)}
+          required
+        />
+
+        <button type="submit">Subscribe</button>
+      </form>
+
+      {message && <p className="newsletter-message">{message}</p>}
     </section>
   );
 }
@@ -169,6 +207,7 @@ function App() {
       <About />
       <WhyChooseUs />
       <Contact />
+      <Newsletter />
       <Footer />
     </div>
   );
