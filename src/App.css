@@ -748,3 +748,34 @@ button,
     font-size: 23px;
   }
 }
+/* Footer Navigation */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #e66b91;
+  text-decoration: underline;
+}
+
+.footer {
+  line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+  .footer-links {
+    gap: 18px;
+  }
+}
