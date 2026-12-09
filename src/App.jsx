@@ -234,6 +234,24 @@ function ScrollToTop() {
     </>
   );
 }
+function NotFound() {
+  return (
+    <div className="not-found">
+      <h1>404</h1>
+      <h2>Oops! Page Not Found</h2>
+
+      <p>
+        Looks like this page has wandered away like a flower in the wind.
+      </p>
+
+      <a href="/" className="primary-btn">
+        Back to Home
+      </a>
+
+      <div className="not-found-flower">🌸</div>
+    </div>
+  );
+}
 function App() {
   const [isLoading, setIsLoading] = React.useState(true);
 
