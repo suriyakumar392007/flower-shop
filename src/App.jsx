@@ -1,122 +1,110 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import React from "react";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
+    <div className="app">
+
+      {/* Navbar */}
+      <nav className="navbar">
+        <h2 className="logo">Bloom<span>ify.</span></h2>
+
+        <ul className="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#flowers">Flowers</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button className="nav-btn">Shop Now</button>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="hero" id="home">
+        <div className="hero-content">
+          <p className="tagline">FRESH FLOWERS, HAPPY MOMENTS</p>
+
+          <h1>
+            Say It With
+            <span> Beautiful Flowers.</span>
+          </h1>
+
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Bring happiness to someone's day with our
+            beautiful collection of fresh and handpicked flowers.
           </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+          <button className="primary-btn">
+            Explore Flowers →
+          </button>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+
+        <div className="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800"
+            alt="Beautiful flower bouquet"
+          />
         </div>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      {/* Featured Flowers */}
+      <section className="flowers" id="flowers">
+        <p className="tagline">OUR COLLECTION</p>
+        <h2>Beautiful Flowers For You</h2>
+
+        <p>
+          Find the perfect flowers for every special occasion.
+        </p>
+      </section>
+
+      {/* About Section */}
+      <section className="about" id="about">
+        <h2>About Bloomify</h2>
+        <p>
+          We believe every flower tells a story.
+          Our mission is to make every moment special
+          with fresh, beautiful and carefully selected flowers.
+        </p>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="why-us">
+        <h2>Why Choose Us?</h2>
+
+        <div className="features">
+          <div className="feature">
+            <h3>🌷 Fresh Flowers</h3>
+            <p>Freshly picked flowers every day.</p>
+          </div>
+
+          <div className="feature">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Beautiful flowers delivered to your door.</p>
+          </div>
+
+          <div className="feature">
+            <h3>💝 Made With Love</h3>
+            <p>Every bouquet is prepared with care.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="contact" id="contact">
+        <h2>Let's Make Someone Smile!</h2>
+        <p>Have a question? We'd love to hear from you.</p>
+        <button className="primary-btn">Contact Us</button>
+      </section>
+
+      {/* Footer */}
+      <footer className="footer">
+        <h2>Bloom<span>ify.</span></h2>
+        <p>Making every moment bloom with happiness.</p>
+        <p>© 2026 Bloomify. All rights reserved.</p>
+      </footer>
+
+    </div>
+  );
 }
 
-export default App
+export default App;
