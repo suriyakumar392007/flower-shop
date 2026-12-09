@@ -407,3 +407,77 @@ body {
     height: 280px;
   }
 }
+/* Smooth Page Animation */
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-content {
+  animation: slideLeft 1s ease;
+}
+
+.hero-image {
+  animation: slideRight 1s ease;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Button Effects */
+button,
+.primary-btn,
+.shop-link,
+.nav-btn {
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover,
+.shop-link:hover,
+.nav-btn:hover {
+  letter-spacing: 1px;
+  box-shadow: 0 8px 20px rgba(230, 107, 145, 0.25);
+}
+
+/* Image Hover */
+.flower-card img {
+  transition: transform 0.5s ease;
+}
+
+.flower-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Feature Hover */
+.feature {
+  cursor: pointer;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
