@@ -235,6 +235,26 @@ function ScrollToTop() {
   );
 }
 function App() {
+  const [isLoading, setIsLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 1200);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (isLoading) {
+    return (
+      <div className="loader">
+        <div className="loader-flower">🌸</div>
+        <h2>Bloomify</h2>
+        <p>Loading beautiful moments...</p>
+      </div>
+    );
+  }
+
   return (
     <div className="app">
       <Navbar />
@@ -245,9 +265,7 @@ function App() {
       <Contact />
       <Newsletter />
       <Footer />
-       <ScrollToTop />
+      <ScrollToTop />
     </div>
   );
 }
-
-export default App;
