@@ -660,3 +660,45 @@ button,
     bottom: 15px;
   }
 }
+/* Loading Screen */
+.loader {
+  position: fixed;
+  inset: 0;
+  background: #fff1f4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.loader-flower {
+  font-size: 65px;
+  animation: flowerRotate 2s infinite ease-in-out;
+}
+
+.loader h2 {
+  color: #315c42;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.loader p {
+  color: #e66b91;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+@keyframes flowerRotate {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
