@@ -131,3 +131,111 @@ body {
   border-radius: 180px 180px 20px 20px;
   box-shadow: 15px 15px 0 #f5c6d3;
 }
+/* Featured Flowers */
+.flowers {
+  padding: 90px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.flowers h2,
+.about h2,
+.why-us h2 {
+  font-size: 36px;
+  color: #315c42;
+  margin-bottom: 18px;
+}
+
+.flowers > p:not(.tagline) {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* About Section */
+.about {
+  padding: 90px 12%;
+  text-align: center;
+  background: #fff1f4;
+}
+
+.about p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #666;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+/* Why Choose Us */
+.why-us {
+  padding: 90px 8%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 45px;
+}
+
+.feature {
+  padding: 35px 25px;
+  background: #fff7f8;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(230, 107, 145, 0.12);
+}
+
+.feature h3 {
+  color: #315c42;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  color: #777;
+  line-height: 1.7;
+}
+
+/* Contact Section */
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+  background: #315c42;
+  color: #ffffff;
+}
+
+.contact h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  color: #e5e5e5;
+  margin-bottom: 25px;
+}
+
+/* Footer */
+.footer {
+  padding: 35px 20px;
+  text-align: center;
+  background: #203e2c;
+  color: #ffffff;
+}
+
+.footer h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #dddddd;
+  margin: 8px 0;
+}
