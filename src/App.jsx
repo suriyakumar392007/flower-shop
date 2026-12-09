@@ -48,14 +48,52 @@ function App() {
       </section>
 
       {/* Featured Flowers */}
-      <section className="flowers" id="flowers">
-        <p className="tagline">OUR COLLECTION</p>
-        <h2>Beautiful Flowers For You</h2>
+<section className="flowers" id="flowers">
+  <p className="tagline">OUR COLLECTION</p>
 
-        <p>
-          Find the perfect flowers for every special occasion.
-        </p>
-      </section>
+  <h2>Beautiful Flowers For You</h2>
+
+  <p>
+    Find the perfect flowers for every special occasion.
+  </p>
+
+  <div className="flower-grid">
+
+    <div className="flower-card">
+      <img
+        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500"
+        alt="Pink roses"
+      />
+      <h3>Pink Roses</h3>
+      <p>Beautiful flowers filled with love.</p>
+      <h4>₹499</h4>
+      <button>Shop Now</button>
+    </div>
+
+    <div className="flower-card">
+      <img
+        src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500"
+        alt="Colorful tulips"
+      />
+      <h3>Colorful Tulips</h3>
+      <p>Bright flowers for happy moments.</p>
+      <h4>₹599</h4>
+      <button>Shop Now</button>
+    </div>
+
+    <div className="flower-card">
+      <img
+        src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500"
+        alt="White flowers"
+      />
+      <h3>White Blooms</h3>
+      <p>Elegant flowers for special days.</p>
+      <h4>₹699</h4>
+      <button>Shop Now</button>
+    </div>
+
+  </div>
+</section>
 
       {/* About Section */}
       <section className="about" id="about">
