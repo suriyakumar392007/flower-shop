@@ -779,3 +779,50 @@ button,
     gap: 18px;
   }
 }
+
+/* ===== Professional Flower Search ===== */
+
+.flower-search {
+  width: min(500px, 90%);
+  margin: 28px auto 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  background: #ffffff;
+  border: 1px solid #ead5dc;
+  border-radius: 40px;
+  box-shadow: 0 5px 20px rgba(80, 40, 50, 0.06);
+  transition: all 0.3s ease;
+}
+
+.flower-search:focus-within {
+  border-color: #b84c70;
+  box-shadow: 0 5px 22px rgba(184, 76, 112, 0.15);
+}
+
+.flower-search span {
+  font-size: 19px;
+}
+
+.flower-search input {
+  flex: 1;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #443038;
+  font-size: 15px;
+}
+
+.flower-search input::placeholder {
+  color: #a99aa0;
+}
+
+.flower-search button {
+  border: none;
+  background: transparent;
+  color: #b84c70;
+  font-size: 19px;
+  cursor: pointer;
+}

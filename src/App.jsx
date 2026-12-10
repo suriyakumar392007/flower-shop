@@ -53,6 +53,7 @@ function Hero() {
 
 function Flowers() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const [searchTerm, setSearchTerm] = useState("");
 
   const products = [
     {
@@ -132,13 +133,17 @@ function Flowers() {
     "Gerberas",
   ];
 
-  const filteredProducts =
-    activeCategory === "All"
-      ? products
-      : products.filter(
-          (flower) => flower.category === activeCategory
-        );
+  const filteredProducts = products.filter((flower) => {
+  const matchesCategory =
+    activeCategory === "All" ||
+    flower.category === activeCategory;
 
+  const matchesSearch =
+    flower.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    flower.category.toLowerCase().includes(searchTerm.toLowerCase());
+
+  return matchesCategory && matchesSearch;
+});
   return (
     <section className="flowers" id="flowers">
       <p className="tagline">OUR COLLECTION</p>
