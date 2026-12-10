@@ -51,26 +51,65 @@ function Hero() {
 }
 
 function Flowers() {
-  const products = [
-    {
-      name: "Pink Roses",
-      price: "₹499",
-      image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500",
-      description: "Beautiful flowers filled with love."
-    },
-    {
-      name: "Colorful Tulips",
-      price: "₹599",
-      image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500",
-      description: "Bright flowers for happy moments."
-    },
-    {
-      name: "White Blooms",
-      price: "₹699",
-      image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500",
-      description: "Elegant flowers for special days."
-    }
-  ];
+  
+const products = [
+  {
+    name: "Red Rose Bouquet",
+    price: "₹499",
+    image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500",
+    description: "Romantic red roses, perfect for expressing love.",
+  },
+  {
+    name: "Pink Roses",
+    price: "₹599",
+    image: "https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=500",
+    description: "Beautiful pink roses filled with sweetness.",
+  },
+  {
+    name: "Colorful Tulips",
+    price: "₹699",
+    image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500",
+    description: "Bright and colorful tulips for happy moments.",
+  },
+  {
+    name: "White Lilies",
+    price: "₹799",
+    image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500",
+    description: "Elegant white lilies for special occasions.",
+  },
+  {
+    name: "Sunflower Bouquet",
+    price: "₹549",
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500",
+    description: "Sunny flowers that bring joy and positivity.",
+  },
+  {
+    name: "Purple Orchids",
+    price: "₹899",
+    image: "https://images.unsplash.com/photo-1566921282796-4d5c8a7a7c6e?w=500",
+    description: "Premium orchids for elegant celebrations.",
+  },
+  {
+    name: "Mixed Flower Bouquet",
+    price: "₹999",
+    image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=500",
+    description: "A lovely combination of fresh seasonal flowers.",
+  },
+  {
+    name: "White Jasmine",
+    price: "₹299",
+    image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=500",
+    description: "Fragrant jasmine flowers for beautiful moments.",
+  },
+  {
+    name: "Pink Gerbera",
+    price: "₹449",
+    image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500",
+    description: "Cheerful gerbera flowers for every celebration.",
+  },
+];
+
+
 
   return (
     <section className="flowers" id="flowers">
