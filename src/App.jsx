@@ -95,7 +95,7 @@ function Flowers() {
       name: "Purple Orchids",
       price: "₹899",
       category: "Orchids",
-      image: "https://images.unsplash.com/photo-1566944985423-4f5f7e1b2a1d?w=600",
+      image: "https://images.unsplash.com/photo-1674737365933-7b3506d4bda5?auto=format&fit=crop&w=600&q=80",
       description: "Premium orchids for elegant celebrations.",
     },
     {
@@ -151,6 +151,21 @@ function Flowers() {
       <h2>Beautiful Flowers For You</h2>
 
       <p>Find the perfect flowers for every special occasion.</p>
+      {/* Flower Search Bar */}
+<div className="flower-search">
+  <span>🔍</span>
+  <input
+    type="text"
+    placeholder="Search your favourite flowers..."
+    value={searchTerm}
+    onChange={(e) => setSearchTerm(e.target.value)}
+  />
+  {searchTerm && (
+    <button onClick={() => setSearchTerm("")}>
+      ✕
+    </button>
+  )}
+</div>
 
       {/* Flower Category Filters */}
       <div className="flower-filters">
