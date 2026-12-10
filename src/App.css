@@ -826,3 +826,52 @@ button,
   font-size: 19px;
   cursor: pointer;
 }
+
+/* ===== Professional Flower Category Design ===== */
+
+.flower-filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px auto 40px;
+  padding: 0 15px;
+}
+
+.filter-btn {
+  padding: 12px 24px;
+  border: 1px solid #ead5dc;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #57404a;
+
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #b84c70;
+  color: #ffffff;
+  border-color: #b84c70;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(184, 76, 112, 0.2);
+}
+
+@media (max-width: 600px) {
+  .flower-filters {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+}
