@@ -875,3 +875,86 @@ button,
     font-size: 13px;
   }
 }
+
+/* ===== BLOOMIFY FINAL PREMIUM PRODUCT DESIGN ===== */
+
+.flower-grid {
+  align-items: stretch;
+}
+
+.flower-card {
+  position: relative;
+  overflow: hidden;
+  background: #fffafa;
+  border: 1px solid #f5e4e9;
+  border-radius: 22px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 25px rgba(80, 40, 50, 0.06);
+}
+
+.flower-card:hover {
+  transform: translateY(-10px);
+  border-color: #e9b7c7;
+  box-shadow: 0 18px 40px rgba(184, 76, 112, 0.15);
+}
+
+.flower-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.5s ease;
+}
+
+.flower-card:hover img {
+  transform: scale(1.06);
+}
+
+.flower-card h3 {
+  margin: 20px 0 10px;
+  color: #315c42;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.flower-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+  flex-grow: 1;
+}
+
+.flower-card h4 {
+  color: #e66b91;
+  font-size: 23px;
+  font-weight: 800;
+  margin: 15px 0 18px;
+}
+
+.flower-card .shop-link {
+  display: inline-block;
+  align-self: center;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: #315c42;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.flower-card .shop-link:hover {
+  background: #e66b91;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(230, 107, 145, 0.25);
+}
+
+@media (max-width: 768px) {
+  .flower-card img {
+    height: 280px;
+  }
+}
