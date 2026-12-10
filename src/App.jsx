@@ -50,87 +50,144 @@ function Hero() {
   );
 }
 
+
 function Flowers() {
-  
-const products = [
-  {
-    name: "Red Rose Bouquet",
-    price: "₹499",
-    image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500",
-    description: "Romantic red roses, perfect for expressing love.",
-  },
-  {
-    name: "Pink Roses",
-    price: "₹599",
-    image: "https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=500",
-    description: "Beautiful pink roses filled with sweetness.",
-  },
-  {
-    name: "Colorful Tulips",
-    price: "₹699",
-    image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500",
-    description: "Bright and colorful tulips for happy moments.",
-  },
-  {
-    name: "White Lilies",
-    price: "₹799",
-    image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500",
-    description: "Elegant white lilies for special occasions.",
-  },
-  {
-    name: "Sunflower Bouquet",
-    price: "₹549",
-    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500",
-    description: "Sunny flowers that bring joy and positivity.",
-  },
-  {
-    name: "Purple Orchids",
-    price: "₹899",
-    image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500",
-    description: "Premium orchids for elegant celebrations.",
-  },
-  {
-    name: "Mixed Flower Bouquet",
-    price: "₹999",
-    image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=500",
-    description: "A lovely combination of fresh seasonal flowers.",
-  },
-  {
-    name: "White Jasmine",
-    price: "₹299",
-    image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=500",
-    description: "Fragrant jasmine flowers for beautiful moments.",
-  },
-  {
-    name: "Pink Gerbera",
-    price: "₹449",
-    image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500",
-    description: "Cheerful gerbera flowers for every celebration.",
-  },
-];
+  const [activeCategory, setActiveCategory] = useState("All");
 
+  const products = [
+    {
+      name: "Red Rose Bouquet",
+      price: "₹499",
+      category: "Roses",
+      image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600",
+      description: "Romantic red roses, perfect for expressing love.",
+    },
+    {
+      name: "Pink Roses",
+      price: "₹599",
+      category: "Roses",
+      image: "https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=600",
+      description: "Beautiful pink roses filled with sweetness.",
+    },
+    {
+      name: "Colorful Tulips",
+      price: "₹699",
+      category: "Tulips",
+      image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600",
+      description: "Bright and colorful tulips for happy moments.",
+    },
+    {
+      name: "White Lilies",
+      price: "₹799",
+      category: "Lilies",
+      image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=600",
+      description: "Elegant white lilies for special occasions.",
+    },
+    {
+      name: "Sunflower Bouquet",
+      price: "₹549",
+      category: "Sunflowers",
+      image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600",
+      description: "Sunny flowers that bring joy and positivity.",
+    },
+    {
+      name: "Purple Orchids",
+      price: "₹899",
+      category: "Orchids",
+      image: "https://images.unsplash.com/photo-1566944985423-4f5f7e1b2a1d?w=600",
+      description: "Premium orchids for elegant celebrations.",
+    },
+    {
+      name: "Mixed Flower Bouquet",
+      price: "₹999",
+      category: "Mixed",
+      image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=600",
+      description: "A lovely combination of fresh seasonal flowers.",
+    },
+    {
+      name: "White Jasmine",
+      price: "₹299",
+      category: "Jasmine",
+      image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600",
+      description: "Fragrant jasmine flowers for beautiful moments.",
+    },
+    {
+      name: "Pink Gerbera",
+      price: "₹449",
+      category: "Gerberas",
+      image: "https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600",
+      description: "Cheerful gerbera flowers for every celebration.",
+    },
+  ];
 
+  const categories = [
+    "All",
+    "Roses",
+    "Tulips",
+    "Lilies",
+    "Sunflowers",
+    "Orchids",
+    "Mixed",
+    "Jasmine",
+    "Gerberas",
+  ];
+
+  const filteredProducts =
+    activeCategory === "All"
+      ? products
+      : products.filter(
+          (flower) => flower.category === activeCategory
+        );
 
   return (
     <section className="flowers" id="flowers">
       <p className="tagline">OUR COLLECTION</p>
+
       <h2>Beautiful Flowers For You</h2>
+
       <p>Find the perfect flowers for every special occasion.</p>
 
+      {/* Flower Category Filters */}
+      <div className="flower-filters">
+        {categories.map((category) => (
+          <button
+            key={category}
+            className={`filter-btn ${
+              activeCategory === category ? "active" : ""
+            }`}
+            onClick={() => setActiveCategory(category)}
+          >
+            {category}
+          </button>
+        ))}
+      </div>
+
+      {/* Flower Product Grid */}
       <div className="flower-grid">
-        {products.map((flower) => (
+        {filteredProducts.map((flower) => (
           <div className="flower-card" key={flower.name}>
             <img src={flower.image} alt={flower.name} />
+
             <h3>{flower.name}</h3>
+
             <p>{flower.description}</p>
+
             <h4>{flower.price}</h4>
 
-           <a
-  className="shop-link"
-  href={`/flower-details?name=${encodeURIComponent(flower.name)}&price=${encodeURIComponent(flower.price)}&image=${encodeURIComponent(flower.image)}&description=${encodeURIComponent(flower.description)}`}
->
-  View Details →
-</a>
+            <a
+              className="shop-link"
+              href={`/flower-details?name=${encodeURIComponent(
+                flower.name
+              )}&price=${encodeURIComponent(
+                flower.price
+              )}&image=${encodeURIComponent(
+                flower.image
+              )}&description=${encodeURIComponent(
+                flower.description
+              )}`}
+            >
+              View Details →
+            </a>
           </div>
         ))}
       </div>
