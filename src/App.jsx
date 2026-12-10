@@ -86,11 +86,11 @@ function Flowers() {
             <p>{flower.description}</p>
             <h4>{flower.price}</h4>
 
-            <a
+           <a
   className="shop-link"
-  href="/flower-details"
+  href={`/flower-details?name=${encodeURIComponent(flower.name)}&price=${encodeURIComponent(flower.price)}&image=${encodeURIComponent(flower.image)}&description=${encodeURIComponent(flower.description)}`}
 >
-  Shop Now →
+  View Details →
 </a>
           </div>
         ))}
