@@ -87,11 +87,11 @@ function Flowers() {
             <h4>{flower.price}</h4>
 
             <a
-              className="shop-link"
-              href={`mailto:hello@bloomify.com?subject=Order ${encodeURIComponent(flower.name)}`}
-            >
-              Shop Now
-            </a>
+  className="shop-link"
+  href="/flower-details"
+>
+  Shop Now →
+</a>
           </div>
         ))}
       </div>
