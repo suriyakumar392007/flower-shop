@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./App.css";
+import FlowerDetails from "./FlowerDetails";
 
 function Navbar() {
   return (
@@ -252,8 +253,12 @@ function NotFound() {
     </div>
   );
 }
+
 function App() {
   const [isLoading, setIsLoading] = React.useState(true);
+
+  const isFlowerDetailsPage =
+    window.location.pathname === "/flower-details";
 
   const isHomePage = window.location.pathname === "/";
 
@@ -265,10 +270,17 @@ function App() {
     return () => clearTimeout(timer);
   }, []);
 
+  // PLACE 1: Flower Details Page
+  if (isFlowerDetailsPage) {
+    return <FlowerDetails />;
+  }
+
+  // PLACE 2: 404 Page
   if (!isHomePage) {
     return <NotFound />;
   }
 
+  // PLACE 3: Loading Screen
   if (isLoading) {
     return (
       <div className="loader">
@@ -279,6 +291,7 @@ function App() {
     );
   }
 
+  // PLACE 4: Home Page
   return (
     <div className="app">
       <Navbar />
