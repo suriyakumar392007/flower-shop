@@ -60,14 +60,14 @@ function Flowers() {
       name: "Red Rose Bouquet",
       price: "₹499",
       category: "Roses",
-      image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600",
+      image: "https://res.cloudinary.com/dizexseir/image/upload/v1627283611/ProImages/vgr6t2tz1uzurb25s1a6.jpg",
       description: "Romantic red roses, perfect for expressing love.",
     },
     {
       name: "Pink Roses",
       price: "₹599",
       category: "Roses",
-      image: "https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=600",
+      image: "https://cdn1.igp.com/f_auto%2Cq_auto%2Ct_pnopt20prodlp/products/p-bunch-of-15-pink-roses-4820-m.jpg",
       description: "Beautiful pink roses filled with sweetness.",
     },
     {
