@@ -86,7 +86,7 @@ const products = [
   {
     name: "Purple Orchids",
     price: "₹899",
-    image: "https://images.unsplash.com/photo-1566921282796-4d5c8a7a7c6e?w=500",
+    image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=500",
     description: "Premium orchids for elegant celebrations.",
   },
   {
